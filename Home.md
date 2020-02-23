@@ -14,6 +14,11 @@ yiqin项目API来自于仓库根目录的`api.py`，此文件以GPLv3许可证�
 from api import api
 yiqin=api()
 ```
+如果你想要自定义请求UA，你可以这么初始化：
+```python
+from api import api
+yiqin=api(ua=请求的UA)
+```
 # API的相应函数
 - `guonei()`函数：获取国内疫情信息
 - `guowai()`函数：获取国外疫情信息
